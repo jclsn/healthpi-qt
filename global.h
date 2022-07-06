@@ -1,6 +1,7 @@
 
 #pragma once
 
+#include "Heartbeat.h"
 #include <chrono>
 int get_bpm();
 int read_bpm_thread();
